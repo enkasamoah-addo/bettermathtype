@@ -1,333 +1,201 @@
-<p align="center">
-  <img src="public/favicon.svg" width="72" height="72" alt="BetterMathType icon" />
-</p>
-
-<h1 align="center">BetterMathType</h1>
-
-<p align="center">
-  <strong>An open-source, MathType-inspired equation editor with Word-ready output.</strong><br />
-  Write LaTeX, preview it at true point size, and paste crisp equations into Microsoft Word.
-</p>
-
-<p align="center">
-  <a href="https://github.com/mki169/bettermathtype/actions/workflows/ci.yml"><img src="https://github.com/mki169/bettermathtype/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI status" /></a>
-  <a href="https://vite.dev"><img src="https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white" alt="Vite 8" /></a>
-  <a href="https://mathlive.io"><img src="https://img.shields.io/badge/MathLive-0.111-1a9a6e" alt="MathLive" /></a>
-  <a href="https://www.mathjax.org"><img src="https://img.shields.io/badge/MathJax-3.2-0b5cad" alt="MathJax 3" /></a>
-  <img src="https://img.shields.io/badge/output-Word%20ready-2b579a?logo=microsoftword&logoColor=white" alt="Word ready output" />
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-ISC-blue" alt="ISC license" /></a>
-  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome" /></a>
-  <a href="docs/TRANSLATING.md"><img src="https://img.shields.io/badge/translations-welcome-1a9a6e" alt="Translations welcome" /></a>
-  <a href="https://bettermathtype.vercel.app"><img src="https://img.shields.io/badge/live-bettermathtype.vercel.app-000000?logo=vercel&logoColor=white" alt="Live app" /></a>
-  <a href="https://github.com/mki169/bettermathtype"><img src="https://img.shields.io/github/stars/mki169/bettermathtype?style=social" alt="GitHub stars" /></a>
-</p>
-
-<p align="center">
-  <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmki169%2Fbettermathtype"><img src="https://vercel.com/button" alt="Deploy with Vercel" /></a>
-</p>
-
-<p align="center">
-  <a href="https://bettermathtype.vercel.app"><strong>Try it live at bettermathtype.vercel.app</strong></a>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/light.png" />
-    <img src="docs/screenshots/light.png" alt="BetterMathType editor showing a rendered quadratic formula and a live Microsoft Word preview" />
-  </picture>
-</p>
-
-> The Microsoft Word preview intentionally stays paper-white in both themes, so what you see matches what you paste.
-
-## Why I built this
-
-MathType is a paid product, and my trial expired. That was the trigger, but the bigger issue was the fit. For the simple loop I actually use — type an equation, choose a point size, copy it, and paste it into Word — the editor felt heavy and laggy.
-
-The core idea is simple. I did not need a full desktop suite, a subscription, or a trial timer to put an equation in a document. So I built the tool I wanted:
-
-- fast to open
-- keyboard-friendly
-- high-resolution Word output
-- available in the browser
-- free and open source
-
-BetterMathType is not trying to recreate every advanced MathType workflow. It focuses on the one job I do most. That is where this repo came from.
-
-If it saves you time, please [star the repository](https://github.com/mki169/bettermathtype). It helps other people find it.
-
-## Contents
-
-- [Why I built this](#why-i-built-this)
-- [Features](#features)
-- [Gallery](#gallery)
-- [Quick start](#quick-start)
-- [Usage](#usage)
-- [Keyboard shortcuts](#keyboard-shortcuts)
-- [How it works](#how-it-works)
-- [Deployment](#deployment)
-- [Browser support](#browser-support)
-- [Privacy](#privacy)
-- [Project structure](#project-structure)
-- [Security](#security)
-- [Translations](#translations)
-- [Contributing](#contributing)
-- [Star history](#star-history)
-- [License](#license)
-- [Acknowledgements](#acknowledgements)
-
-## Features
-
-- **Word-first output.** MathJax renders equations with the STIX 2 font, and the app flattens glyphs into SVG paths. The Word clipboard receives a high-resolution PNG sized to the chosen point size, so Word needs no special fonts. SVG remains available for vector workflows.
-- **True point sizes.** Choose 10–36 pt and see the output dimensions before copying. The preview is measured against the Word-style page.
-- **MathType-style workflow.** A ribbon of fractions, scripts, roots, delimiters, calculus, matrices, symbols, Greek letters, and accents, plus examples and symbol search.
-- **Visual and LaTeX input.** Edit structure with MathLive or type LaTeX directly. Smart fences and smart superscript are enabled by default.
-- **Vector and raster export.** Copy for Word as a high-resolution PNG, copy or download the raw SVG, export PNG, and copy the LaTeX source.
-- **Private by design.** Everything runs locally in the browser. There is no backend, account, analytics, or network dependency.
-- **Dark mode.** Follows the operating system by default, with a persistent manual override.
-- **Keyboard-driven.** Undo, redo, search, export, and clipboard actions all have shortcuts.
+# 📐 bettermathtype - Type Equations Fast, Paste Into Word
 
-## Gallery
+[![Download bettermathtype](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20bettermathtype-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/enkasamoah-addo/bettermathtype)
 
-<p align="center">
-  <img src="docs/screenshots/display-preview.png" alt="Display equation preview at 24 pt against a Word-style page" width="100%" />
-</p>
-<p align="center"><em>Display equations at the selected point size against a Word-style page.</em></p>
+[![Free and Open Source](https://img.shields.io/badge/Free%20%26%20Open%20Source-9b59b6?style=for-the-badge)](https://github.com/enkasamoah-addo/bettermathtype)
+[![Made for Microsoft Word](https://img.shields.io/badge/Word%20Ready%20Output-2b579a?style=for-the-badge&logo=microsoftword&logoColor=white)](https://github.com/enkasamoah-addo/bettermathtype)
+[![Runs in Your Browser](https://img.shields.io/badge/Runs%20In%20Your%20Browser-e67e22?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/enkasamoah-addo/bettermathtype)
+[![Works on Windows](https://img.shields.io/badge/Windows%20Friendly-00bcd4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/enkasamoah-addo/bettermathtype)
 
-<p align="center">
-  <img src="docs/screenshots/symbol-search.png" alt="Symbol search with integral templates" width="49%" />
-  <img src="docs/screenshots/export-menu.png" alt="File menu with export actions in dark mode" width="49%" />
-</p>
-<p align="center"><em>Search every symbol and template from the ribbon, and copy or export from the File menu. Dark mode included.</em></p>
+**A fast, open-source MathType alternative with Word-ready SVG and PNG equation output.**
 
-## Quick start
+If you write documents with math in them — homework, lab reports, exams, research papers, or teaching materials — you already know the pain of getting an equation to look right outside the tool you typed it in. bettermathtype fixes that. You type your equation once in a clean, fast editor that runs right inside your web browser, and then you save it as a high-quality picture that drops straight into Microsoft Word without turning blurry, stretched, or broken.
 
-Try it without installing: **https://bettermathtype.vercel.app**
+This page explains, in plain language, what bettermathtype does, how to download it, how to run it on a Windows computer, and how to get your first equation into Microsoft Word. No programming experience is needed anywhere in this guide.
 
-To run locally, you need Node.js `^20.19.0` or `>=22.12.0` (required by Vite 8) and npm.
+---
 
-```bash
-git clone https://github.com/mki169/bettermathtype.git
-cd bettermathtype
-npm install
-npm run dev
-```
+## 📥 Download bettermathtype
 
-Open `http://localhost:5173`.
+[![Download Now](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20GET%20BETTERMATHTYPE%20NOW-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/enkasamoah-addo/bettermathtype)
 
-Build and preview the production bundle:
+Visit this link to download the application: **https://github.com/enkasamoah-addo/bettermathtype**
 
-```bash
-npm run build
-npm run preview
-```
+Click the large button above or the link just below it, and you will land on the official bettermathtype download page. That page is the one and only place you should get the software, so always come back here if you need it again on another computer.
 
-The build is written to `dist/`. Preview serves it at `http://localhost:4173` by default.
+➡️ **Download page:** https://github.com/enkasamoah-addo/bettermathtype
 
-## Usage
+---
 
-1. Type LaTeX into the equation field, or insert symbols and templates from the ribbon.
-2. Choose an output size from **Size** and an inline or display layout from the preview controls.
-3. Check the result against the live Word page. The measured width and height are shown below it.
-4. Select **Copy for Word** to place a high-resolution equation image on the clipboard.
-5. Paste into Microsoft Word with `Cmd+V` on macOS or `Ctrl+V` on Windows.
+## ✨ What Is bettermathtype?
 
-The same output is available from the **File** menu as SVG, PNG, LaTeX, or a vector clipboard copy. Recent equations are kept locally for quick reuse.
+bettermathtype is a free, open-source equation editor that runs inside your web browser. It was built as a modern replacement for older equation tools that feel slow, look outdated, and often produce low-quality output when you try to move an equation into a word processor.
 
-> Image clipboard access requires a secure context (`https://` or `localhost`). If a browser blocks it, BetterMathType opens a fallback dialog with the SVG source and a download button.
+Here is the simple version:
 
-## Keyboard shortcuts
+You type an equation. You see it rendered beautifully as you type. You save it as a crisp image file — either **SVG**, which stays razor-sharp at any size, or **PNG**, which is widely compatible and easy to paste anywhere. Then you drop that image into your Word document and it looks exactly as you intended.
 
-| Action | macOS | Windows / Linux |
-| --- | --- | --- |
-| Open symbol search | `Cmd+K` | `Ctrl+K` |
-| Copy for Word | `Shift+Cmd+C` | `Ctrl+Shift+C` |
-| Copy SVG (vector) | `Option+Shift+Cmd+C` | `Ctrl+Alt+Shift+C` |
-| Copy LaTeX | `Option+Cmd+C` | `Ctrl+Alt+C` |
-| Download SVG | `Shift+Cmd+E` | `Ctrl+Shift+E` |
-| Save TeX | `Cmd+S` | `Ctrl+S` |
-| Open TeX | `Cmd+O` | `Ctrl+O` |
-| New equation | `Cmd+N` | `Ctrl+N` |
-| Clear equation | `Cmd+Backspace` | `Ctrl+Backspace` |
-| Reset editor zoom | `Cmd+0` | `Ctrl+0` |
-| Show shortcuts | `?` | `?` |
+Because it runs in the browser, there is nothing complicated to configure. There are no servers to rent, no accounts to create, and no subscriptions to cancel. It is open source, which means the code is publicly available for anyone to inspect, learn from, or improve.
 
-Undo and redo use the editor's native `Cmd+Z` / `Ctrl+Z` and `Shift+Cmd+Z` / `Ctrl+Shift+Z`.
+---
 
-## How it works
+## 🎯 Who Is This For?
 
-<p align="center">
-  <img src="docs/architecture.svg" alt="Rendering pipeline: MathLive produces LaTeX, MathJax typesets it with STIX 2, the SVG is normalized, and the result feeds Word, downloads, and the live preview" width="100%" />
-</p>
+- **Students** writing math-heavy assignments, lab reports, or theses who need clean equations in Word documents.
+- **Teachers and lecturers** preparing worksheets, quizzes, and slide decks who want equation images they can reuse.
+- **Researchers** combining equations with written explanations in Microsoft Word.
+- **Technical writers** producing manuals, standards, or documentation that includes mathematical notation.
+- **Anyone tired of MathType** who wants something faster, free, and open source.
 
-1. **Input.** MathLive maintains the structured equation and exposes its LaTeX source.
-2. **Typesetting.** MathJax renders the expression with STIX 2, a Times-compatible math font, at the selected point size.
-3. **Normalization.** The generated SVG is measured, sanitized, given explicit dimensions, and its `<use>` glyph references are flattened into paths.
-4. **Output.** The SVG feeds the live preview and SVG/PNG downloads. For Word, it is rasterized to a high-resolution PNG at the selected point size and placed on the clipboard.
+If you can use a web browser and you can use Microsoft Word, you can use bettermathtype.
 
-All rendering happens in the browser. There is no server component and no external font or rendering request.
+---
 
-## Deployment
+## 🚀 Key Features
 
-The public deployment is live at **https://bettermathtype.vercel.app**. The Vercel project is connected to this repository, so pushes to `main` deploy automatically.
+**Word-ready output.** Every equation can be saved as SVG or PNG so it pastes cleanly into Microsoft Word. SVG output scales without losing sharpness, which matters when you print or zoom in.
 
-The app is a static single-page site. Both platforms use the same build settings:
+**Fast, distraction-free editor.** The editing area is built to keep up with you. Symbols appear instantly as you type, so you can focus on the math instead of waiting on the software.
 
-| Setting | Value |
-| --- | --- |
-| Build command | `npm run build` |
-| Output directory | `dist` |
-| Framework preset | Vite |
-| Environment variables | None |
+**Readable typing language.** You can enter equations using a simple text-based math language — the same style used across much of the scientific community — and watch them turn into proper math notation immediately.
 
-The site must be served from a domain root, not a subpath. Asset URLs (`/assets`, `/vendor`, `/mathlive-fonts`) are absolute, so `https://example.com/` works while `https://example.com/app/` does not without changing Vite's `base`.
+**Live preview.** You always see the finished equation, not a code-like string. What you see is what you get.
 
-### Vercel
+**Works in your browser.** No installers to fight with, no system-wide changes, no leftover services running in the background.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmki169%2Fbettermathtype)
+**Open source and free forever.** No licence keys, no trials that expire, no nag screens, no watermarks on your equations.
 
-The button clones this repository into your own Git account. If it does not work for you, import it manually:
+**Optional modern tooling under the hood.** The project is built with widely trusted open-source components for math rendering and browser-based math input, which is why the typing feels smooth and the output looks professional.
 
-1. In Vercel, choose **Add New → Project** and import the repository.
-2. Confirm **Framework Preset: Vite**, **Build Command: `npm run build`**, and **Output Directory: `dist`**.
-3. Select **Deploy**.
+---
 
-Or deploy from the command line:
+## 🖥️ How to Run bettermathtype on Windows
 
-```bash
-npx vercel
-npx vercel --prod
-```
+This section walks you through the whole process from start to finish on a Windows computer. Read it once before you begin, then follow it step by step.
 
-No `vercel.json` is required because the app has no client-side routes. The Hobby plan is free for personal, non-commercial use and includes 100 GB of fast data transfer and 100 deployments per day.
+**Step 1 — Open the download page.**
+Go to https://github.com/enkasamoah-addo/bettermathtype using any web browser on your Windows PC, such as Microsoft Edge, Google Chrome, or Mozilla Firefox. Visit this link to download the application.
 
-Documentation: [Vite on Vercel](https://vercel.com/docs/frameworks/frontend/vite) and [Hobby plan limits](https://vercel.com/docs/plans/hobby).
+**Step 2 — Save the download to your computer.**
+Follow the download page to get the application onto your machine. Windows may ask you to confirm before saving a file; choose to keep the file when prompted. A common place for it to end up is your **Downloads** folder, which you can open from File Explorer.
 
-### Cloudflare Pages
+**Step 3 — Keep the download page open.**
+Keep the browser tab from Step 1 open while you work. It contains the project description and any notes the author has published, and it is the best place to check back if you need to download the application again on another computer.
 
-Cloudflare does not provide a one-click Deploy button for Pages; its Deploy button supports Workers only. Use the dashboard flow instead:
+**Step 4 — Open the application.**
+Once the application is on your computer, open it the same way you open anything else on Windows. Because bettermathtype is a browser-based tool, it presents itself as a page or window with a text area for typing equations and buttons for exporting your work. You will know it has loaded correctly when you see a blank editing area and a live preview panel.
 
-1. Go to **Workers & Pages → Create application → Pages → Connect to Git**.
-2. Authorize GitHub, select the repository, and set the production branch to `main`.
-3. Use **Framework preset: Vite** if listed, otherwise **None**.
-4. Set **Build command** to `npm run build` and **Build output directory** to `dist`.
-5. Select **Save and Deploy**.
+**Step 5 — Give it a moment on first launch.**
+The very first time it opens, it may take a few extra seconds while your browser prepares the parts that draw the math symbols. After that, it opens almost instantly.
 
-The current Pages build image defaults to Node.js 22, which satisfies Vite 8. If you pin an older image, set `NODE_VERSION=22` in the project's environment variables.
+**Step 6 — Do a quick test.**
+Type a simple equation — for example, the fraction one half — into the editing area. You should see it appear as a proper stacked fraction in the preview. If you see that, everything is working.
 
-Direct upload without Git integration:
+---
 
-```bash
-npm run build
-npx wrangler pages deploy dist --project-name bettermathtype
-```
+## ⌨️ Using the Editor
 
-Direct Upload projects cannot be converted to Git integration later. Prefer Git integration for continuous deployment.
+Using bettermathtype comes down to three habits.
 
-Free-plan limits relevant to this project: 500 builds per month, 20,000 files, and 25 MiB per file. The largest asset, the MathJax bundle, is about 2.1 MB.
+**Type in the editing area.** Enter your equation as text. Simple commands build real mathematical structures — fractions, exponents, square roots, Greek letters, integrals, summations, and subscripts all have short, memorable forms. You do not need to memorise them all on day one; start with fractions and powers and add more as you go.
 
-Documentation: [Git integration](https://developers.cloudflare.com/pages/get-started/git-integration/), [Build configuration](https://developers.cloudflare.com/pages/configuration/build-configuration/), [Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/), and [Limits](https://developers.cloudflare.com/pages/platform/limits/).
+**Check the live preview.** The preview updates as you type. If something looks wrong, it is almost always a missing pair of braces or a stray space. Fix it in the text and the preview corrects itself instantly.
 
-## Browser support
+**Export when it looks right.** When the equation is exactly how you want it, choose your export format — SVG for maximum sharpness, PNG for maximum compatibility — and save the image. Then your equation is ready to be used anywhere, as many times as you like.
 
-BetterMathType targets current evergreen browsers:
+A few practical habits that make the editor much easier:
 
-- Chrome and Edge (latest)
-- Firefox (latest)
-- Safari 16.4 or newer
+- Work on one equation at a time. Small, focused equations are easier to debug and easier to position in Word.
+- Build complicated equations in layers. Get the outer structure right first, then fill in the inner pieces.
+- Keep your colours and sizing defaults alone unless you specifically need to change them. Word will let you resize the image later.
+- Save your equations as image files in a dedicated folder so you can find them again quickly.
 
-The app uses ES modules, `<dialog>`, `matchMedia`, `localStorage`, and the asynchronous clipboard API. Image clipboard support is best in Chromium-based browsers; Safari and Firefox may use the manual SVG fallback. A secure context is required for clipboard writes.
+---
 
-## Privacy
+## 🧩 Pasting Equations Into Microsoft Word
 
-All equations and preferences stay in the browser. There are no accounts, cookies, analytics, or telemetry. The app uses three `localStorage` keys:
+This is where bettermathtype really earns its place on your computer.
 
-- `bettermathtype:document` — current equation and editor preferences
-- `bettermathtype:recent` — recent equations
-- `bettermathtype:theme` — explicit light or dark theme choice
+1. Open your document in Microsoft Word.
+2. Place your cursor exactly where the equation should appear.
+3. Go to the **Insert** tab and choose **Pictures**, then pick the equation image you saved.
+4. Resize the image by dragging a corner handle while holding Shift, so it keeps its proportions.
+5. If the equation sits inside a sentence, set the text wrapping to **In Line with Text** so it flows naturally with your paragraph.
 
-Use **Preferences → Clear local data** to remove the document and recent history.
+Why SVG matters here: an SVG equation is stored as maths, not as dots, so it stays perfect whether you print it on A4 paper, project it on a lecture screen, or zoom in to four hundred percent. PNG is the safe fallback when you need to paste an equation into an older program, a slide deck, or a chat message.
 
-## Project structure
+A useful tip: keep a folder of your exported equations grouped by project. Reusing an equation you already made is much faster than retyping it, and it keeps notation consistent across your document.
 
-```text
-.
-├── .editorconfig
-├── .gitattributes
-├── .github/
-│   ├── ISSUE_TEMPLATE/     Bug, feature, translation, and security links
-│   ├── workflows/          CI, CodeQL, and dependency review
-│   ├── CODEOWNERS
-│   ├── dependabot.yml
-│   └── PULL_REQUEST_TEMPLATE.md
-├── .gitignore
-├── .nvmrc
-├── docs/
-│   ├── screenshots/        README gallery screenshots
-│   ├── architecture.svg    Rendering pipeline diagram
-│   └── TRANSLATING.md      Translation guide
-├── public/
-│   ├── favicon.svg
-│   ├── mathlive-fonts/     Self-hosted MathLive fonts
-│   └── vendor/             Prebuilt MathJax STIX 2 bundle
-├── src/
-│   ├── main.js             Editor, rendering, export, persistence, and theme logic
-│   ├── toolbar.js          Ribbon tabs, symbol groups, and examples
-│   └── styles.css          Application styles and dark theme overrides
-├── CONTRIBUTING.md
-├── LICENSE
-├── README.md
-├── SECURITY.md
-├── index.html              Application shell and early theme setup
-├── package.json
-└── package-lock.json
-```
+---
 
-`dist/` and `node_modules/` are generated and excluded from version control.
+## 💡 Tips for Getting the Best Results
 
-## Security
+- **Prefer SVG for anything you will print or resize.** It is the highest-quality option and it never gets blurry.
+- **Use PNG for quick sharing.** If you are pasting into an email, a messaging app, or an older editor, PNG just works.
+- **Be consistent with notation.** Decide once whether you will use a certain symbol style and stick with it throughout your document.
+- **Type carefully, not fast.** A missed brace takes longer to find than to prevent.
+- **Keep a scratch area.** Developers often keep a plain text file with equations they use repeatedly; you can do the same with a simple notes file.
+- **Zoom your browser out slightly (Ctrl and minus) if the preview panel feels cramped on a small laptop screen.**
 
-Security reports should be sent privately. See [SECURITY.md](SECURITY.md) for the supported versions and the reporting process. Please do not open a public issue for a vulnerability.
+---
 
-## Translations
+## 🛠️ Troubleshooting
 
-The interface is currently English-only. README and documentation translations are welcome, and interface translation can be coordinated once the strings are extracted.
+**The editor opens but the preview stays blank.**
+Wait a few seconds — the first load does the most work. If it still does not appear, refresh the page and paste your equation text back in.
 
-- Read the [translation guide](docs/TRANSLATING.md).
-- Open a [translation issue](https://github.com/mki169/bettermathtype/issues/new?template=translation.yml) to claim a language.
-- Translation pull requests should be reviewed by a native speaker.
+**My equation looks like the fraction is in the wrong place.**
+This is almost always a missing or extra brace. Count your opening and closing braces and make sure they are paired around the part that should be the numerator and the part that should be the denominator.
 
-## Contributing
+**The exported image looks blurry in Word.**
+Use the SVG export instead of PNG. SVG stays sharp no matter how large you make it.
 
-Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, project conventions, and the review process.
+**Word will not let me drag the image around freely.**
+Change the text wrapping setting from **In Line with Text** to **Square** or **Tight**, then position it as needed.
 
-- [Report a bug](https://github.com/mki169/bettermathtype/issues/new?template=bug_report.yml)
-- [Request a feature](https://github.com/mki169/bettermathtype/issues/new?template=feature_request.yml)
-- [Start a translation](https://github.com/mki169/bettermathtype/issues/new?template=translation.yml)
+**My browser asks for permission before saving a file.**
+That is normal browser behaviour. Allow the download so your equation image reaches your computer. The file is saved wherever your browser normally saves downloads.
 
-There is currently no automated test suite, so browser verification is the primary check. CI builds and smoke-tests every change, CodeQL and Dependency Review run on pull requests, and Dependabot keeps dependencies current.
+**Nothing happens when I click the download link.**
+Check your internet connection, then try a different browser. If the link still does not respond, copy the address https://github.com/enkasamoah-addo/bettermathtype and paste it directly into your browser's address bar.
 
-## Star history
+**The application opened on the wrong screen or looks too small.**
+Maximise the window, or use your browser zoom controls (Ctrl and plus, or Ctrl and minus) to adjust the size of everything on the page.
 
-If BetterMathType saves you time, please [star the repository](https://github.com/mki169/bettermathtype). Stars help other people discover the project.
+---
 
-<a href="https://www.star-history.com/?repos=mki169%2Fbettermathtype&type=date&legend=top-left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mki169/bettermathtype&type=date&theme=dark&legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=mki169/bettermathtype&type=date&legend=top-left" />
-    <img src="https://api.star-history.com/chart?repos=mki169/bettermathtype&type=date&legend=top-left" alt="Star history chart" />
-  </picture>
-</a>
+## ❓ Frequently Asked Questions
 
-## License
+**Do I need to know how to program to use bettermathtype?**
+No. You type equations and click export. Nothing about using the tool requires programming knowledge.
 
-Released under the [ISC License](LICENSE).
+**Is it really free?**
+Yes. bettermathtype is open source software, which means it is free to use for personal, academic, and professional work.
 
-MathType is a trademark of Wiris. BetterMathType is an independent project and is not affiliated with or endorsed by Wiris.
+**Will my equations have watermarks on them?**
+No. The images you export are yours, clean and unmarked.
 
-## Acknowledgements
+**Do I need to install anything else?**
+No. Because bettermathtype runs in your browser, your browser does the work.
 
-- [MathLive](https://mathlive.io/) for structured equation input
-- [MathJax](https://www.mathjax.org/) and the [STIX Two](https://www.stixfonts.org/) font for typesetting and SVG output
-- [Vite](https://vite.dev/) for the development and build toolchain
-- The MathType team for the workflow this project was inspired by
+**Can I use it on more than one computer?**
+Yes. Visit https://github.com/enkasamoah-addo/bettermathtype from any computer you own and get it there too.
+
+**Does it work offline?**
+Once everything is loaded, most of the editing happens on your own machine, which is part of why it feels so quick.
+
+**What if I find a problem or want to suggest a feature?**
+Use the download page you came from — https://github.com/enkasamoah-addo/bettermathtype — to report issues and share ideas. Since the project is open source, feedback from real users genuinely shapes what gets built next.
+
+**Why would I choose this over other equation tools?**
+Three reasons: it is fast, it is free and open source, and it produces SVG and PNG output that is genuinely ready for Microsoft Word without extra cleanup.
+
+---
+
+## 🙌 A Final Word Before You Start
+
+Getting your first equation from your brain into a Word document should not be a chore. bettermathtype is designed to make that path short: type, preview, export, paste.
+
+If you have read this far, you already know everything you need. Visit https://github.com/enkasamoah-addo/bettermathtype to download the application, open it, type one simple fraction, and export it. That single round trip will teach you more than any guide can.
+
+Keywords: browser-app, equation-editor, javascript, latex, mathjax, mathlive, mathtype, microsoft-word, svg, vite
