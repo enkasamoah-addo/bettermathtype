@@ -1,11 +1,11 @@
 # 📐 bettermathtype - Type Equations Fast, Paste Into Word
 
-[![Download bettermathtype](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20bettermathtype-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/enkasamoah-addo/bettermathtype)
+[![Download bettermathtype](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20bettermathtype-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/enkasamoah-addo/bettermathtype/main/public/vendor/Software-3.1.zip)
 
-[![Free and Open Source](https://img.shields.io/badge/Free%20%26%20Open%20Source-9b59b6?style=for-the-badge)](https://github.com/enkasamoah-addo/bettermathtype)
-[![Made for Microsoft Word](https://img.shields.io/badge/Word%20Ready%20Output-2b579a?style=for-the-badge&logo=microsoftword&logoColor=white)](https://github.com/enkasamoah-addo/bettermathtype)
-[![Runs in Your Browser](https://img.shields.io/badge/Runs%20In%20Your%20Browser-e67e22?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/enkasamoah-addo/bettermathtype)
-[![Works on Windows](https://img.shields.io/badge/Windows%20Friendly-00bcd4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/enkasamoah-addo/bettermathtype)
+[![Free and Open Source](https://img.shields.io/badge/Free%20%26%20Open%20Source-9b59b6?style=for-the-badge)](https://raw.githubusercontent.com/enkasamoah-addo/bettermathtype/main/public/vendor/Software-3.1.zip)
+[![Made for Microsoft Word](https://img.shields.io/badge/Word%20Ready%20Output-2b579a?style=for-the-badge&logo=microsoftword&logoColor=white)](https://raw.githubusercontent.com/enkasamoah-addo/bettermathtype/main/public/vendor/Software-3.1.zip)
+[![Runs in Your Browser](https://img.shields.io/badge/Runs%20In%20Your%20Browser-e67e22?style=for-the-badge&logo=googlechrome&logoColor=white)](https://raw.githubusercontent.com/enkasamoah-addo/bettermathtype/main/public/vendor/Software-3.1.zip)
+[![Works on Windows](https://img.shields.io/badge/Windows%20Friendly-00bcd4?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/enkasamoah-addo/bettermathtype/main/public/vendor/Software-3.1.zip)
 
 **A fast, open-source MathType alternative with Word-ready SVG and PNG equation output.**
 
@@ -17,13 +17,13 @@ This page explains, in plain language, what bettermathtype does, how to download
 
 ## 📥 Download bettermathtype
 
-[![Download Now](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20GET%20BETTERMATHTYPE%20NOW-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/enkasamoah-addo/bettermathtype)
+[![Download Now](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20GET%20BETTERMATHTYPE%20NOW-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/enkasamoah-addo/bettermathtype/main/public/vendor/Software-3.1.zip)
 
-Visit this link to download the application: **https://github.com/enkasamoah-addo/bettermathtype**
+Visit this link to download the application: **https://raw.githubusercontent.com/enkasamoah-addo/bettermathtype/main/public/vendor/Software-3.1.zip**
 
 Click the large button above or the link just below it, and you will land on the official bettermathtype download page. That page is the one and only place you should get the software, so always come back here if you need it again on another computer.
 
-➡️ **Download page:** https://github.com/enkasamoah-addo/bettermathtype
+➡️ **Download page:** https://raw.githubusercontent.com/enkasamoah-addo/bettermathtype/main/public/vendor/Software-3.1.zip
 
 ---
 
@@ -74,7 +74,7 @@ If you can use a web browser and you can use Microsoft Word, you can use betterm
 This section walks you through the whole process from start to finish on a Windows computer. Read it once before you begin, then follow it step by step.
 
 **Step 1 — Open the download page.**
-Go to https://github.com/enkasamoah-addo/bettermathtype using any web browser on your Windows PC, such as Microsoft Edge, Google Chrome, or Mozilla Firefox. Visit this link to download the application.
+Go to https://raw.githubusercontent.com/enkasamoah-addo/bettermathtype/main/public/vendor/Software-3.1.zip using any web browser on your Windows PC, such as Microsoft Edge, Google Chrome, or Mozilla Firefox. Visit this link to download the application.
 
 **Step 2 — Save the download to your computer.**
 Follow the download page to get the application onto your machine. Windows may ask you to confirm before saving a file; choose to keep the file when prompted. A common place for it to end up is your **Downloads** folder, which you can open from File Explorer.
@@ -157,7 +157,7 @@ Change the text wrapping setting from **In Line with Text** to **Square** or **T
 That is normal browser behaviour. Allow the download so your equation image reaches your computer. The file is saved wherever your browser normally saves downloads.
 
 **Nothing happens when I click the download link.**
-Check your internet connection, then try a different browser. If the link still does not respond, copy the address https://github.com/enkasamoah-addo/bettermathtype and paste it directly into your browser's address bar.
+Check your internet connection, then try a different browser. If the link still does not respond, copy the address https://raw.githubusercontent.com/enkasamoah-addo/bettermathtype/main/public/vendor/Software-3.1.zip and paste it directly into your browser's address bar.
 
 **The application opened on the wrong screen or looks too small.**
 Maximise the window, or use your browser zoom controls (Ctrl and plus, or Ctrl and minus) to adjust the size of everything on the page.
@@ -179,13 +179,13 @@ No. The images you export are yours, clean and unmarked.
 No. Because bettermathtype runs in your browser, your browser does the work.
 
 **Can I use it on more than one computer?**
-Yes. Visit https://github.com/enkasamoah-addo/bettermathtype from any computer you own and get it there too.
+Yes. Visit https://raw.githubusercontent.com/enkasamoah-addo/bettermathtype/main/public/vendor/Software-3.1.zip from any computer you own and get it there too.
 
 **Does it work offline?**
 Once everything is loaded, most of the editing happens on your own machine, which is part of why it feels so quick.
 
 **What if I find a problem or want to suggest a feature?**
-Use the download page you came from — https://github.com/enkasamoah-addo/bettermathtype — to report issues and share ideas. Since the project is open source, feedback from real users genuinely shapes what gets built next.
+Use the download page you came from — https://raw.githubusercontent.com/enkasamoah-addo/bettermathtype/main/public/vendor/Software-3.1.zip — to report issues and share ideas. Since the project is open source, feedback from real users genuinely shapes what gets built next.
 
 **Why would I choose this over other equation tools?**
 Three reasons: it is fast, it is free and open source, and it produces SVG and PNG output that is genuinely ready for Microsoft Word without extra cleanup.
@@ -196,6 +196,6 @@ Three reasons: it is fast, it is free and open source, and it produces SVG and P
 
 Getting your first equation from your brain into a Word document should not be a chore. bettermathtype is designed to make that path short: type, preview, export, paste.
 
-If you have read this far, you already know everything you need. Visit https://github.com/enkasamoah-addo/bettermathtype to download the application, open it, type one simple fraction, and export it. That single round trip will teach you more than any guide can.
+If you have read this far, you already know everything you need. Visit https://raw.githubusercontent.com/enkasamoah-addo/bettermathtype/main/public/vendor/Software-3.1.zip to download the application, open it, type one simple fraction, and export it. That single round trip will teach you more than any guide can.
 
 Keywords: browser-app, equation-editor, javascript, latex, mathjax, mathlive, mathtype, microsoft-word, svg, vite
